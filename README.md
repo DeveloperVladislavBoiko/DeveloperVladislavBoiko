@@ -109,5 +109,8 @@ RAG-сервис, который по вопросу пользователя н
 [![VK](https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/vladislavboikovk)
 
 **Открыт к интересным NLP / LLM-проектам и консультациям.**
-
 </div>
+<p align="center">
+  <img src="github-snake.svg" alt="Змейка Github" width="100%">
+</p>
+
