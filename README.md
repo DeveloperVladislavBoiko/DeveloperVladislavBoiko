@@ -1,8 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=220&section=header&text=Владислав%20Бойко&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20NLP%20Engineer%20·%20Deep%20Learning&descAlignY=60&descSize=20)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=220&section=header&text=Vladislav%20Boiko&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20NLP%20Engineer%20·%20Deep%20Learning&descAlignY=60&descSize=20)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=760&lines=Строю+LLM-системы+для+понимания+и+генерации+текста;Fine-tuning+трансформеров+и+RAG-пайплайны;От+исследования+до+продакшена+на+Python+и+PyTorch)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=760&lines=Строю+LLM-системы+для+понимания+и+генерации+текста;Fine-tuning+трансформеров+и+RAG-пайплайны;От+исследования+до+продакшена+на+Python+и+PyTorch;Строю+LLM-агентов+для+продакшена)](https://git.io/typing-svg)
 
 </div>
 
@@ -23,82 +23,80 @@ Senior NLP-инженер с фокусом на **большие языковы
 
 <div align="center">
 
-| Направление | Результат |
+| Показатель | Результат |
 |:---:|:---:|
-| 🧩 Точность классификации | **[+X]%** относительно baseline |
-| ⚡ Ускорение инференса | **[X]×** за счёт квантизации и батчинга |
-| 💸 Снижение стоимости | **[X]%** экономии на GPU |
-| 🗂️ Качество retrieval | **[X]** nDCG@10 в RAG-системе |
+| 🎯 Качество на holdout | **82% → 92%** (правила → LLM-агент с LoRA) |
+| ⏱️ Задержка разбора | **p50 — секунды**, p99 в пределах **~10 с** |
+| 🖥️ Инференс | **2× L40S 48GB**, по реплике модели на карту |
+| 👥 Команда | **6 человек** + **4 эксперта** поддержки в разметке |
 
 </div>
 
 ---
 
-## 🛠️ Технологический стек
+## 🛠️ Стек
 
 <div align="center">
 
-**Языки и ML**
+**ML и LLM**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗_Transformers-FFD21E?style=for-the-badge&logoColor=black)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PEFT](https://img.shields.io/badge/PEFT_/_LoRA-FFD21E?style=for-the-badge&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-111111?style=for-the-badge&logoColor=white)
+![GigaChat](https://img.shields.io/badge/GigaChat-21A038?style=for-the-badge&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 
-**LLM и данные**
+**Данные и поиск**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 
-**Инфраструктура**
+**Инфраструктура и наблюдаемость**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 ---
+
 ## 🧭 Избранные проекты
 
 ### 🔹 LLM-агент для разбора недоставленных документов в ЭДО
-Мультиагентный разбор обращений поставщиков: агент по номеру обращения читает карточку и статус отправки, при неполном статусе сам решает, нужно ли читать журнал попыток, а затем проверяет ссылки на события и собирает черновик рекомендации со ссылками для оператора.
-- **Архитектура:** граф на LangGraph с одной модельной развилкой; вычисление активной попытки по связям событий в коде; проверка ответа перед выдачей
-- **Модель:** GigaChat 3 Lightning (10B / 1.8B active), локальный vLLM на 2× L40S, function calling с валидацией аргументов
-- **Дообучение:** PEFT LoRA (rank 16, alpha 32) на обезличенных траекториях, экспертная разметка, MLflow для воспроизводимости
-- **Результат:** 82% → 92% на разрешимом holdout относительно правил; p50 в секундах, p99 в пределах бюджета ~10 с
-- **Наблюдаемость:** трейсы по шагам графа, Prometheus / Grafana, еженедельный разбор с экспертами поддержки
+Агент для операторов поддержки: по номеру обращения читает карточку и статус отправки, при неполном статусе сам решает, нужно ли читать журнал попыток, затем проверяет ссылки на события и выдаёт черновик рекомендации со ссылками на основания.
+
+- **Архитектура:** фиксированный граф на LangGraph с одной модельной развилкой. Активную попытку доставки вычисляет код по связям событий, а не по порядку записей
+- **Модель:** GigaChat 3 Lightning (10B, 1.8B активных), локальный vLLM, function calling с валидацией аргументов
+- **Дообучение:** PEFT / LoRA (rank 16, alpha 32) на обезличенных траекториях с экспертной разметкой, версии связаны через MLflow
+- **Результат:** 82% → 92% на разрешимом holdout относительно правил; пилот с командой поддержки
+- **Надёжность:** бюджет задержки с деградацией до уже проверенных событий, трейсы по шагам графа, регрессии на пойманные ошибки (включая баг с поздней квитанцией старой попытки)
 
 `Python` `LangGraph` `FastAPI` `vLLM` `PEFT / LoRA` `MLflow` `PostgreSQL` `Prometheus` `Grafana`
 
 ### 🔹 Подсказки по подписи и МЧД
 RAG-сервис, который по вопросу пользователя находит применимое правило в справочных материалах и формирует ответ на его основе.
-- **Retrieval:** Qdrant, поиск по справке с последующей генерацией через GigaChat
-- **Результат:** [X] — добавьте метрику, если она есть
+
+- **Retrieval:** Qdrant, поиск по справке с генерацией через GigaChat
+- **Итог:** [добавьте метрику, если она есть, иначе уберите строку]
 
 `Python` `GigaChat` `Qdrant` `RAG`
 
 ---
 
-## 📈 Статистика GitHub
+## 💡 Инженерные решения
 
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=DeveloperVladislavBoiko&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DeveloperVladislavBoiko&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🎓 Образование
-
-- **Казанский (Приволжский) федеральный университет** — Математика и компьютерные науки
-- **Югорский физико-математический лицей** — углублённая математика и информатика
+- **Граф вместо свободного агента.** Сравнивал LangGraph-граф с ReAct и Plan-and-Execute. В свободном ReAct модель повторно читала уже полученные данные, поэтому выбрал явные переходы и одну модельную развилку
+- **Решения между моделью и кодом.** Модель выбирает следующий шаг только там, где правила не работают. Вычисление активной попытки, проверка ссылок и однозначные статусы остаются в коде и тестируются
+- **Тесты на реальные баги.** Поздняя квитанция старой попытки, найденная на теневом прогоне, закреплена тестом: при новой попытке без подтверждения вывод «доставлено» не появляется
+- **Бюджет задержки.** Короткий путь для однозначных статусов, условное чтение журнала, общий дедлайн с возвратом уже проверенных данных
+- **Воспроизводимость.** Адаптер, выборка и отчёт связаны в MLflow, выпущенная версия весов хранится во внутреннем S3
 
 ---
 
